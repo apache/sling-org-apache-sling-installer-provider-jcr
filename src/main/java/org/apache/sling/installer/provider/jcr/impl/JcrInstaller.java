@@ -95,7 +95,7 @@ public class JcrInstaller implements UpdateHandler {
     private static final String CONFIG_FILE_EXTENSION = ".cfg.json";
 
     /** Configuration file extensions supported by the OSGi installer, see InternalResource in installer core. */
-    private static final List<String> SUPPORTED_CONFIG_FILE_EXTENSIONS = Arrays.asList(".config", ".properties", ".cfg");
+    private static final List<String> SUPPORTED_CONFIG_FILE_EXTENSIONS = Arrays.asList(".config", ".properties", ".cfg", ".cfg.json");
 
     @ObjectClassDefinition(id = "org.apache.sling.installer.provider.jcr.impl.JcrInstaller", name = "Apache Sling JCR Installer", description = "Installs OSGi bundles and configurations found in the JCR Repository.")
     static @interface Configuration {
